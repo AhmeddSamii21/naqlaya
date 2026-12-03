@@ -152,6 +152,22 @@ export function ArrowLeftIcon(props: IconProps) {
   )
 }
 
+export function ArrowRightIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M4 12h15.5M13.5 6l6 6-6 6" />
+    </svg>
+  )
+}
+
+export function PhoneIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M6.4 3.4h2.7l1.4 4.1-2 1.3a12.2 12.2 0 0 0 6.7 6.7l1.3-2 4.1 1.4v2.7a2.3 2.3 0 0 1-2.5 2.3A16.6 16.6 0 0 1 4.1 5.9a2.3 2.3 0 0 1 2.3-2.5Z" />
+    </svg>
+  )
+}
+
 export function MenuIcon(props: IconProps) {
   return (
     <svg {...base(props)}>

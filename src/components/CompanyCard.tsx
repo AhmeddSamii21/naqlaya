@@ -1,6 +1,8 @@
 import type { ComponentType, SVGProps } from 'react'
+import { Link } from 'react-router-dom'
 import type { Service } from '../data/companies'
 import {
+  ArrowLeftIcon,
   CraneIcon,
   PackageIcon,
   PinIcon,
@@ -40,7 +42,11 @@ export default function CompanyCard({ company }: { company: Company }) {
   const tone = avatarTones[(company.id - 1) % avatarTones.length]
 
   return (
-    <article className="company-card">
+    <Link
+      to={`/companies/${company.id}`}
+      className="company-card"
+      aria-label={`عرض تفاصيل ${company.name}`}
+    >
       <div className="company-card__head">
         <span className={`company-avatar avatar-${tone}`} aria-hidden="true">
           {monogram(company.name)}
@@ -88,6 +94,11 @@ export default function CompanyCard({ company }: { company: Company }) {
           شاحنة {company.truckSize}
         </span>
       </div>
-    </article>
+
+      <span className="company-card__cta">
+        عرض التفاصيل
+        <ArrowLeftIcon width={14} height={14} />
+      </span>
+    </Link>
   )
 }
