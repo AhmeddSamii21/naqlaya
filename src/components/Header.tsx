@@ -56,6 +56,15 @@ export default function Header() {
           >
             الشركات
           </NavLink>
+          <NavLink
+            to="/my-bookings"
+            className={({ isActive }) =>
+              `nav-link${isActive ? ' is-active' : ''}`
+            }
+            onClick={() => setOpen(false)}
+          >
+            حجوزاتي
+          </NavLink>
         </nav>
 
         <button

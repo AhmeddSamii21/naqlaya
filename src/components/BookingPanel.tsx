@@ -900,9 +900,15 @@ function BookingSuccess({ booking }: { booking: Booking }) {
         </div>
       </dl>
 
-      <Link to="/" className="btn btn-primary btn-lg">
-        العودة للرئيسية
-      </Link>
+      <div className="success-actions">
+        <Link to="/" className="btn btn-primary btn-lg">
+          العودة للرئيسية
+        </Link>
+        <Link to="/my-bookings" className="btn btn-outline btn-lg">
+          <CalendarIcon width={17} height={17} />
+          عرض حجوزاتي
+        </Link>
+      </div>
     </div>
   )
 }

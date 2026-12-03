@@ -27,6 +27,7 @@ export default function Footer() {
         <nav className="footer-links" aria-label="روابط التذييل">
           <Link to="/">الرئيسية</Link>
           <Link to="/companies">الشركات</Link>
+          <Link to="/my-bookings">حجوزاتي</Link>
         </nav>
 
         <div className="footer-meta">

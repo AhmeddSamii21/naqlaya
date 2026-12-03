@@ -56,3 +56,18 @@ export function saveBooking(booking: Booking): boolean {
     return false
   }
 }
+
+export function cancelBooking(reference: string): boolean {
+  try {
+    const bookings = loadBookings()
+    localStorage.setItem(
+      BOOKINGS_KEY,
+      JSON.stringify(
+        bookings.filter((booking) => booking.reference !== reference),
+      ),
+    )
+    return true
+  } catch {
+    return false
+  }
+}

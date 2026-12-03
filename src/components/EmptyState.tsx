@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { SearchIcon } from './Icons'
 
 interface EmptyStateProps {
@@ -5,6 +6,7 @@ interface EmptyStateProps {
   message: string
   actionLabel: string
   onAction: () => void
+  icon?: ReactNode
 }
 
 export default function EmptyState({
@@ -12,11 +14,12 @@ export default function EmptyState({
   message,
   actionLabel,
   onAction,
+  icon,
 }: EmptyStateProps) {
   return (
     <div className="empty-state" role="status">
       <span className="empty-state__icon" aria-hidden="true">
-        <SearchIcon width={30} height={30} />
+        {icon ?? <SearchIcon width={30} height={30} />}
       </span>
       <h3>{title}</h3>
       <p>{message}</p>
